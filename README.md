@@ -107,7 +107,7 @@ ________________________________________
 •	Customers with an established purchase history and higher review ratings are meaningfully more likely to subscribe.
 ________________________________________
 📬 Contact
-Ishani Tripathi | 📧 ishanitrp128@gmail.com | 🔗 LinkedIn 
+Ishani Tripathi | 📧 ishanitrp128@gmail.com | 🔗 LinkedIn[linkedin.com/in/ishani-tripathi-4382b2354/]
 ________________________________________
 ⭐ If you found this project useful, consider giving it a star!
 
